@@ -1,43 +1,44 @@
-##👋 Hi, I'm Ibrahim | Head of Project Management at DevoraOne
+About
 
-I lead project management at DevoraOne, where we help businesses turn ambitious ideas into powerful digital products through modern software engineering, AI-driven automation, and end-to-end product development.
+Project Management Professional (PMP) with over 7 years of experience in technology project management, software development, and enterprise IT. Experienced in managing end-to-end product and software delivery, coordinating cross-functional teams, and translating business requirements into structured technical execution.
 
-We partner with startups, growing businesses, and established enterprises to design, build, and scale technology solutions that solve real-world challenges and drive measurable business impact.
+My experience spans a broad range of technology domains, including software engineering, AI-driven solutions, enterprise infrastructure, cybersecurity, networking, and cloud technologies. I have worked closely with stakeholders, engineering teams, and business leadership to manage project scope, timelines, resources, risks, and delivery expectations.
 
-My focus is on bridging business objectives with technology execution, ensuring projects are strategically planned, efficiently delivered, and built for long-term success.
+Over the course of my career, I have personally managed projects and engagements involving organizations and brands such as RTA (UAE Government), Bolt, GetAround, Rival Finance, Paythen, Blur.io, Sibme, Kickbot, and Ucardia.
 
-💼 Industries We Work With
+Areas of Experience
 
-Our experience spans a diverse range of industries, including:
+Project & Program Management
+Software Development & Product Delivery
+Agile Project Management & Scrum
+AI Product Management & Automation
+Stakeholder Management & Client Relations
+Technical Project Planning & Execution
+Risk, Scope, Budget & Resource Management
+Enterprise IT Infrastructure & Networking
+Cloud Technologies & DevOps
+Cybersecurity & Information Security
 
-💳 FinTech & Financial Services – Banking, Payments, Digital Finance
-🧬 HealthTech, EdTech & LegalTech
-🏢 PropTech, Manufacturing, Retail & E-commerce
-🚚 Freight, Transportation & Logistics
-🌐 Cybersecurity, Blockchain & Web3
-✈️ Travel, Hospitality & Social Networking
-🗣️ Communication & Collaboration Platforms
-🏛️ Government, Public Sector & Defence Technology
-🔧 What We Build
+Industry Experience
 
-At DevoraOne, we deliver technology solutions across the entire product lifecycle:
+Financial Services & FinTech | Healthcare | Education | Legal Technology | Real Estate & PropTech | Manufacturing | Retail & E-commerce | Transportation & Logistics | Cybersecurity | Government & Public Sector | Communication Platforms.
 
-Web & Mobile Development: React, Next.js, Node.js, Python, and modern application frameworks.
-AI & Intelligent Automation: AI-powered applications, SaaS platforms, and business process automation.
-Custom Software & APIs: Scalable, secure, and business-focused software solutions.
-Blockchain & Web3: Smart contracts, decentralized applications, and NFT platforms.
-Cloud & DevOps: Cloud architecture, infrastructure optimization, deployment, and cybersecurity integrations.
-Product Development: From discovery and planning to development, launch, and continuous improvement.
-🧠 Trusted by Innovative Brands
+Professional Certifications
 
-We've had the opportunity to work with and deliver solutions for brands and organizations including:
+Project Management Professional (PMP) – Pearson
+Microsoft AI Product Manager Professional Certificate – Microsoft
+Agile Project Management – Google
+Red Hat Certified System Administrator (RHCSA) – Red Hat
+Offensive Security Certified Professional (OSCP) – OffSec
+Microsoft Certified Systems Engineer: Security (MCSE) – Microsoft
+Linux Enterprise Professional Certification (LPIC-3) – Udemy
+Certified Information Systems Security Professional (CISSP) – ISC2
+Red Hat Certified System Administrator in Red Hat OpenStack – Red Hat
+Cisco Certified Network Professional (CCNP) – Cisco
 
-Kickbot, Ucardia, RTA (UAE Government), Rival Finance, GetAround, Bolt, Paythen, Blur.io, Sibme, and more.
+I value structured execution, technical understanding, clear communication, and accountability. My professional approach combines project management discipline with a practical understanding of the technologies and engineering processes behind the products being delivered.
 
-🚀 Let's Build Something Meaningful
+Professional Contact
 
-Whether you're a startup looking to bring an idea to life or an established organization ready to modernize and scale, we're always open to exploring new opportunities and building impactful technology together.
-
-📫 Email: hello@devoraone.com
-🌐 Website: https://www.devoraone.com
-💼 LinkedIn: https://www.linkedin.com/in/ibrahimatdevoraone/
+Email: pwa2019@protonmail.com
+Website: https://www.devoraone.com
